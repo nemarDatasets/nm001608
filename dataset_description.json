@@ -1,0 +1,29 @@
+{
+  "Name": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "PDDL-1.0",
+  "Authors": [
+    "Arun Singh",
+    "Rachel C. Cole",
+    "Arturo I. Espinoza",
+    "Darin Brown",
+    "James F. Cavanagh",
+    "Nandakumar S. Narayanan"
+  ],
+  "EthicsApprovals": [
+    "All protocols were approved by the University of Iowa Office of the Institutional Review Board (IRB)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1",
+      "Version": "7a78668238998fadcb6520d3ceda1e60dbaf7fd1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.clinph.2019.12.399",
+    "https://narayanan.lab.uiowa.edu/datasets",
+    "https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1"
+  ],
+  "Version": "1.0.0"
+}

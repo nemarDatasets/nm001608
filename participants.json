@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Group-prefixed participant code from the upstream filename"
+  }
+}

@@ -1,0 +1,9 @@
+# Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG
+
+Private-first BIDS raw EEG conversion of https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1. It contains all 39 upstream BrainVision recordings, one for each of 39 group-prefixed participant codes, and 3.320767 header-measured hours.
+
+Task `pedaling` is the documented lower-limb task: a black warning cue precedes a green GO cue that instructs one pedal rotation. Marker codes 1 and 2 are represented as `warning cue` and `GO cue`; other codes retain their upstream text.
+
+The `.eeg` signal files are byte-identical to the pinned release and all 39 have distinct SHA-256 checksums. BrainVision file references were updated for BIDS names. `New Segment` acquisition timestamps were replaced with `19000101000000000000`; marker positions, types, and descriptions are unchanged. Non-recording demographics, processed MATLAB data, scripts, documents, and tables were omitted. No participant crosswalk or demographics were added.
+
+Source creators: Arun Singh, Rachel C. Cole, Arturo I. Espinoza, Darin Brown, James F. Cavanagh, Nandakumar S. Narayanan. Official study index: https://narayanan.lab.uiowa.edu/datasets. Paper: https://doi.org/10.1016/j.clinph.2019.12.399. Licence: PDDL-1.0 as stated in the pinned release. Exact ethics quote from the study paper: “All protocols were approved by the University of Iowa Office of the Institutional Review Board (IRB).”

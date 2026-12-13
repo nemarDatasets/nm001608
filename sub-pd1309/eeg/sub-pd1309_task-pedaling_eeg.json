@@ -1,0 +1,19 @@
+{
+  "TaskName": "pedaling",
+  "TaskDescription": "Lower-limb pedaling initiated by a visual warning cue followed by a GO cue.",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 293.58,
+  "RecordingType": "continuous",
+  "EEGReference": "Pz",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "customized 64-channel cap",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0
+}

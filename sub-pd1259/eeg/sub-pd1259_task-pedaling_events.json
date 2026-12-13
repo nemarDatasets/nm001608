@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Cue meaning documented by the source release"
+  },
+  "value": {
+    "Description": "Original numeric BrainVision marker code"
+  },
+  "sample": {
+    "Description": "Zero-based event sample"
+  }
+}
