@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Arun Singh": {},
+    "Rachel C. Cole": {},
+    "Arturo I. Espinoza": {},
+    "Darin Brown": {},
+    "James F. Cavanagh": {},
+    "Nandakumar S. Narayanan": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.clinph.2019.12.399",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001608",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001608",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
+  "license": "PDDL-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.47 GB (79 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings from 39 participants performing a lower-limb pedaling task, collected to study frontal theta and beta oscillations during movement in Parkinson's disease. In each trial a warning cue was followed by a GO cue instructing one pedal rotation. The dataset is a BIDS conversion of the original BrainVision recordings, with signal files unchanged from the source release.",
+  "methods_description": "EEG was recorded in BrainVision format during a pedaling task. A black warning cue preceded a green GO cue that instructed one pedal rotation. Marker codes 1 and 2 are labeled as warning cue and GO cue. The BIDS conversion kept the original signal files byte-identical and updated the BrainVision file references.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "theta oscillations"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "lower-limb movement"
+    },
+    {
+      "term": "pedaling"
+    }
+  ],
+  "source_hash": "0334e7a37842a032955e25ef09c9bc6c53e99b94092d5c6ee8c032c1ce1c6963"
+}
