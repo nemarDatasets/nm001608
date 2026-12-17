@@ -1,5 +1,5 @@
 {
-  "Name": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
+  "Name": "Frontal theta and beta oscillations during lower-limb movement in Parkinson\u2019s disease: raw pedaling EEG",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "PDDL-1.0",
@@ -25,5 +25,5 @@
     "https://narayanan.lab.uiowa.edu/datasets",
     "https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

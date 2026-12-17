@@ -1,2 +1,5 @@
+1.0.1 2026-12-17
+  - Generated derivatives/neuralreport/ via neural_report_qc.
+
 1.0.0 2026-12-13
 - Signal-preserving BIDS conversion of 39 raw BrainVision recordings from pinned revision 7a78668238998fadcb6520d3ceda1e60dbaf7fd1.
