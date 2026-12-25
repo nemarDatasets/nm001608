@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
-  "description": "Raw EEG recordings from 39 participants performing a lower-limb pedaling task, collected to study frontal theta and beta oscillations in Parkinson's disease. Each trial presents a warning cue followed by a GO cue that instructs one pedal rotation. The BIDS conversion contains all 39 BrainVision recordings, totaling about 3.3 hours of data.",
-  "methods_description": "Participants performed a pedaling task in which a black warning cue preceded a green GO cue instructing one pedal rotation. EEG was recorded in BrainVision format, and event markers 1 and 2 are labeled as warning cue and GO cue.",
+  "description": "Raw EEG recordings from 39 participants, including healthy controls and people with Parkinson's disease, performing a lower-limb pedaling task. Each trial has a warning cue followed by a GO cue that instructs one pedal rotation. The data support analysis of frontal theta and beta oscillations during lower-limb movement. They are a BIDS conversion of the BrainVision release of the original study.",
+  "methods_description": "EEG was recorded in BrainVision format during a pedaling task in which a black warning cue preceded a green GO cue instructing one pedal rotation. The BIDS conversion keeps the original .eeg signal files byte-identical. BrainVision file references were updated for BIDS naming, and New Segment acquisition timestamps were replaced with a placeholder.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,16 +24,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "pedaling"
+      "term": "theta oscillations"
+    },
+    {
+      "term": "beta oscillations"
     },
     {
       "term": "lower-limb movement"
     },
     {
-      "term": "theta oscillations"
-    },
-    {
-      "term": "beta oscillations"
+      "term": "pedaling"
     }
   ],
   "related_identifiers": [
@@ -68,7 +68,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "5dc5ffe1ac731781570b90d83695ce2e1dc94e8a2f6986681bc446c9ebe5202e"
+  "source_hash": "8a85b2673129231b5b18253736dde4f19e862ff60f118d33da2e831e8492f033"
 }
