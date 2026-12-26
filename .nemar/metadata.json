@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task",
-  "description": "Continuous BrainVision EEG and left-ankle accelerometry recorded during a cued lower-limb pedaling task in 26 people with Parkinson's disease and 13 healthy controls (39 recordings, about 3.3 hours in total). Participants saw a warning cue followed by a GO cue that prompted one pedal rotation. The dataset is a raw BIDS conversion of the original study data and supports Parkinson's disease classification and the study of frontal theta and beta activity during movement.",
-  "methods_description": "EEG was recorded with a 64-channel Brain Products cap, Pz as online reference, FPz as ground and a 0.1 Hz high-pass filter. Each recording has 63 EEG channels plus three left-ankle accelerometer axes, sampled at 500 Hz. In the pedaling task, a small black circle warned participants to prepare and a green circle prompted one pedal rotation.",
+  "description": "Continuous 64-channel BrainVision EEG and left-ankle accelerometry recorded during a lower-limb pedaling task. The dataset comprises 39 recordings, one per participant, from 26 people with Parkinson's disease and 13 controls, totaling about 3.3 hours. It supports study of frontal theta and beta oscillations during lower-limb movement and classification of Parkinson's disease. Data are provided as raw BIDS with event markers for warning and GO cues.",
+  "methods_description": "EEG was recorded with a 64-channel cap and Brain Products actiCHamp amplifier (Pz online reference, FPz ground) at 500 Hz, yielding 63 EEG channels plus three ankle accelerometer axes. Participants performed a pedaling task in which a small black circle warned them to prepare and a green circle prompted one pedal rotation. All subjects provided written informed consent and the protocols were approved by the University of Iowa IRB.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "accelerometry"
     },
     {
-      "term": "theta oscillations"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3af78656b4edf7d3bd710313e3a6267c89d5074c3e19682e2b5342c5d35543f4"
+  "source_hash": "7a9fb011ee30830df8c3d88b2f667ca69702a4f14fe48841d0817c5165cf99b7"
 }
