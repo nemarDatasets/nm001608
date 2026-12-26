@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG`.
+Automated signal quality and feasibility summary for `Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

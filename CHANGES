@@ -1,3 +1,6 @@
+1.0.3	2026-12-26
+  - Cite the PRED+CT d011 rights notice and study approval, align the title with the pinned mirror, document the acquisition filter and marker timing, and refresh NeuralReport.
+
 1.0.2	2026-12-25
 	- README renamed to README.md with Source and Ethics sections; unverified ethics quote removed from EthicsApprovals; LICENSE replaced with official PDDL notice; scheduler-specific tier wording removed from neuralreport text.
 

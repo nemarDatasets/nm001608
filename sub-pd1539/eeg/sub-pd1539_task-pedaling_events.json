@@ -4,14 +4,19 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Event duration",
+    "Description": "Duration encoded by the BrainVision marker in seconds, independent of how long the cue was displayed.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Cue meaning documented by the source release"
+    "Description": "Visual cue or recording segment boundary.",
+    "Levels": {
+      "warning cue": "Small black circle (S  1).",
+      "GO cue": "Green circle signaling one pedal rotation (S  2).",
+      "New Segment/": "BrainVision segment boundary after the initial segment."
+    }
   },
   "value": {
-    "Description": "Original numeric BrainVision marker code"
+    "Description": "Numeric stimulus code, with n/a for segment boundaries."
   },
   "sample": {
     "Description": "Zero-based event sample"

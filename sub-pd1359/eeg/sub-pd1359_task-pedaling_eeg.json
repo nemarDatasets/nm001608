@@ -1,6 +1,6 @@
 {
   "TaskName": "pedaling",
-  "TaskDescription": "Lower-limb pedaling initiated by a visual warning cue followed by a GO cue.",
+  "TaskDescription": "A small black warning circle preceded a green GO circle prompting one pedal rotation initiated with the left leg.",
   "Manufacturer": "Brain Products",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 500.0,
@@ -8,7 +8,7 @@
   "RecordingDuration": 315.26,
   "RecordingType": "continuous",
   "EEGReference": "Pz",
-  "EEGGround": "Fpz",
+  "EEGGround": "FPz",
   "EEGPlacementScheme": "customized 64-channel cap",
   "EEGChannelCount": 63,
   "EOGChannelCount": 0,

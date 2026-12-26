@@ -1,23 +1,33 @@
-# Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG
+# Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task
 
-Private-first BIDS raw EEG conversion of the upstream BrainVision release mirrored at https://huggingface.co/datasets/jalauer/Singh2020 (pinned revision 7a78668238998fadcb6520d3ceda1e60dbaf7fd1). It contains all 39 upstream BrainVision recordings, one for each of 39 group-prefixed participant codes (`sub-control*`, `sub-pd*`), totalling 3.320767 hours measured from the headers.
+This raw BIDS dataset contains continuous BrainVision EEG and ankle accelerometry from a lower-limb pedaling study. The 39 recordings span 3.320767 hours, one recording per participant. The study included 26 people with Parkinson’s disease and 13 controls.
 
 ## Source
 
-- Dataset mirror: https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1
-- Official study index: https://narayanan.lab.uiowa.edu/datasets
-- Study paper: https://doi.org/10.1016/j.clinph.2019.12.399
+The conversion uses all 39 BrainVision triplets in `raw_data/` at [jalauer/Singh2020](https://huggingface.co/datasets/jalauer/Singh2020/tree/7a78668238998fadcb6520d3ceda1e60dbaf7fd1), revision `7a78668238998fadcb6520d3ceda1e60dbaf7fd1`. All 39 signal files have distinct SHA-256 checksums matching the pinned release. The conversion excludes the processed MATLAB files, the modeling table with participant information, scripts and study documents.
 
-The mirror card states the licence as PDDL v1.0 and names the source authors. The conversion is pinned to the revision above; `dataset_description.json` records the same URL and version.
+## Redistribution rights
 
-## Task
+The [University of New Mexico PRED+CT registry](https://predict.cs.unm.edu/downloads.php) lists **d011, PD Gait** under Arun Singh and Kumar Narayanan. That row links the [study paper](https://doi.org/10.1016/j.clinph.2019.12.399) and identifies the lower-limb pedaling task, BrainVision format, 26 patients and 13 controls. The paper names PREDiCT and the [University of Iowa lab](https://narayanan.lab.uiowa.edu/datasets) as data sources in its acknowledgments. The [project FAQ](https://predict.cs.unm.edu/help.php) identifies study coauthor James F. Cavanagh as a project lead.
 
-Task `pedaling` is the documented lower-limb task: a black warning cue precedes a green GO cue that instructs one pedal rotation. Marker codes 1 and 2 are represented as `warning cue` and `GO cue`; other codes retain their upstream text.
+The registry gives the following notice under “Additional Information” (original spelling).
 
-## Conversion notes
+> This database and its contents are made available under the Public Domian Dedication and License v1.0.
 
-The `.eeg` signal files are byte-identical to the pinned release and all 39 have distinct SHA-256 checksums. BrainVision file references were updated for BIDS names. `New Segment` acquisition timestamps were replaced with `19000101000000000000`; marker positions, types, and descriptions are unchanged. Non-recording demographics, processed MATLAB data, scripts, documents, and tables were omitted. No participant crosswalk or demographics were added.
+The notice links to the [Open Data Commons PDDL 1.0](https://opendatacommons.org/licenses/pddl/1.0/). This is the PDDL-1.0 dedication documented in the mirror and in `LICENSE`.
 
-## Authors
+## Task and signals
 
-Arun Singh, Rachel C. Cole, Arturo I. Espinoza, Darin Brown, James F. Cavanagh, Nandakumar S. Narayanan.
+In `task-pedaling`, a small black circle warned participants to prepare. A green circle prompted one pedal rotation. The event tables contain 2,128 warning cues (code 1), 2,120 GO cues (code 2) and five additional segment boundaries. The first segment marker in each recording remains in the marker file. Event durations describe the one-sample markers. The paper reports a 0.5-second display for the warning cue.
+
+The study used a 64-channel cap with Brain Products equipment, Pz as online reference, FPz as ground and a 0.1 Hz high-pass filter during acquisition. Each file stores 63 EEG channels and three left-ankle accelerometer axes (X, Y and Z, classified as MISC). The accelerometer unit label `C` comes from the BrainVision headers. Acquisition and stored sampling rates are both 500 Hz. The analysis steps described in the paper, including epoching and average referencing, apply to the processed data excluded here.
+
+BrainVision file references use BIDS filenames. All 44 New Segment timestamps use the placeholder `19000101000000000000`. The quality report is in `derivatives/neuralreport/report.html`.
+
+## Ethics
+
+Section 2.1 of [Singh et al. (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8112379/) reports approval and consent in separate sentences.
+
+> All protocols were approved by the University of Iowa Office of the Institutional Review Board (IRB).
+
+> All subjects provided written informed consent.
