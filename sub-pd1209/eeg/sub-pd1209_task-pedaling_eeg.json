@@ -4,7 +4,12 @@
   "Manufacturer": "Brain Products",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 500.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "BrainVision low cutoff": {
+      "TimeConstant": "10 s",
+      "Channels": "63 EEG channels only"
+    }
+  },
   "RecordingDuration": 287.14,
   "RecordingType": "continuous",
   "EEGReference": "Pz",
@@ -15,5 +20,12 @@
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 3,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "actiCHamp",
+  "HardwareFilters": {
+    "BrainVision high cutoff": {
+      "CutoffFrequency": "140 Hz",
+      "Channels": "All 66 channels"
+    }
+  }
 }

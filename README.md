@@ -8,7 +8,13 @@ The conversion uses all 39 BrainVision triplets in `raw_data/` at [jalauer/Singh
 
 ## Redistribution rights
 
-The [University of New Mexico PRED+CT registry](https://predict.cs.unm.edu/downloads.php) lists **d011, PD Gait** under Arun Singh and Kumar Narayanan. That row links the [study paper](https://doi.org/10.1016/j.clinph.2019.12.399) and identifies the lower-limb pedaling task, BrainVision format, 26 patients and 13 controls. The paper names PREDiCT and the [University of Iowa lab](https://narayanan.lab.uiowa.edu/datasets) as data sources in its acknowledgments. The [project FAQ](https://predict.cs.unm.edu/help.php) identifies study coauthor James F. Cavanagh as a project lead.
+The [study paper](https://doi.org/10.1016/j.clinph.2019.12.399) identifies two sources in its acknowledgments.
+
+> All data and code for this study will be available on-line at narayanan.lab.uiowa.edu or PREDiCT.
+
+Both sources link to the same **PD Gait** folder in study coauthor James F. Cavanagh’s University of New Mexico OneDrive. The [Iowa lab](https://narayanan.lab.uiowa.edu/datasets) links it under the paper title as [Code/Dataset](https://bit.ly/3aTu766). The [University of New Mexico PRED+CT registry](https://predict.cs.unm.edu/downloads.php) links it as [the d011 download](https://bit.ly/32dsmMS). The [project FAQ](https://predict.cs.unm.edu/help.php) names Cavanagh as a project lead.
+
+Registry entry **d011, PD Gait** names Arun Singh and Kumar Narayanan, links the same paper and describes BrainVision recordings of the lower-limb pedaling task in 26 patients and 13 controls. The PDDL terms below come from that registry. The Hugging Face uploader disclaims ownership of the data.
 
 The registry gives the following notice under “Additional Information” (original spelling).
 
@@ -24,7 +30,9 @@ Each participant has a single `sub-*/eeg/` directory. The BrainVision header (`.
 
 In `task-pedaling`, a small black circle warned participants to prepare. A green circle prompted one pedal rotation. The event tables contain 2,128 warning cues (code 1), 2,120 GO cues (code 2) and five additional segment boundaries. The first segment marker in each recording remains in the marker file. Event durations describe the one-sample markers. The paper reports a 0.5-second display for the warning cue.
 
-The study used a 64-channel cap with Brain Products equipment, Pz as online reference, FPz as ground and a 0.1 Hz high-pass filter during acquisition. Each recording has 66 channels in total, comprising 63 EEG channels and three left-ankle accelerometer axes (X, Y and Z, classified as MISC). The accelerometer unit label `C` comes from the BrainVision headers. Acquisition and stored sampling rates are both 500 Hz. The analysis steps described in the paper, including epoching and average referencing, apply to the processed data excluded here.
+The study used a 64-channel cap with a Brain Products actiCHamp amplifier, Pz as online reference and FPz as ground. Each recording has 66 channels in total, comprising 63 EEG channels and three left-ankle accelerometer axes (X, Y and Z, classified as MISC). The accelerometer unit label `C` comes from the BrainVision headers. Acquisition and stored sampling rates are both 500 Hz. The analysis steps described in the paper, including epoching and average referencing, apply to the processed data excluded here.
+
+The original BrainVision headers list DC to 140 Hz with the notch filter off for all 66 channels. The software filter table lists a 10 s low-cutoff time constant for the 63 EEG channels and no filter for the accelerometer. The paper reports a 0.1 Hz high-pass filter. As the headers give the software setting in seconds, the EEG `low_cutoff` field in hertz is marked `n/a`. The sidecars preserve the original time constant.
 
 BrainVision file references use BIDS filenames. All 44 New Segment timestamps use the placeholder `19000101000000000000`. The quality report is in `derivatives/neuralreport/report.html`.
 

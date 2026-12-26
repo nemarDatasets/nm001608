@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T12:43:08+00:00",
+  "generated_at": "2026-12-26T13:40:18+00:00",
   "dataset_id": "nm001608",
   "dataset_title": "Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task",
   "modality": "eeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261226T124257Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261226T134012Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "e24789f13cb57178",
+      "cache_root": "d77bbb7a04b4b823",
       "complete": true
     },
-    "generated_at": "2026-12-26T12:42:57+00:00",
-    "invocation_id": "d8399acf6dcc45f49a24103786334512",
+    "generated_at": "2026-12-26T13:40:12+00:00",
+    "invocation_id": "78c3a6ab663f4c3fa5b5f6fc4cfb738e",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00047315657138824463,
-        "overview": 0.0015316158533096313,
-        "data_volume": 0.004098564386367798,
-        "study_overview": 0.7861382812261581,
-        "sensor3d": 0.000591084361076355,
-        "events": 0.024882853031158447,
-        "evoked": 1.11311674118042e-05,
-        "decoding": 5.155801773071289e-06,
-        "drop_grid": 7.018446922302246e-06,
-        "encoding": 5.841255187988281e-06,
-        "connectivity": 6.4373016357421875e-06,
-        "config": 0.01717264950275421,
-        "runtime": 0.00042463839054107666
+        "verdict": 0.000243455171585083,
+        "overview": 0.0006139576435089111,
+        "data_volume": 0.0018785446882247925,
+        "study_overview": 0.2585444301366806,
+        "sensor3d": 0.000161781907081604,
+        "events": 0.007074505090713501,
+        "evoked": 4.127621650695801e-06,
+        "decoding": 2.1010637283325195e-06,
+        "drop_grid": 2.473592758178711e-06,
+        "encoding": 2.2202730178833008e-06,
+        "connectivity": 2.637505531311035e-06,
+        "config": 0.005731076002120972,
+        "runtime": 0.0001269131898880005
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T12:42:57+00:00",
+      "recorded_at": "2026-12-26T13:40:12+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 1.876860722899437,
-      "accounted_s": 1.5028311014175415,
-      "overhead_s": 0.37402962148189545,
+      "total_s": 0.6240135431289673,
+      "accounted_s": 0.5191857665777206,
+      "overhead_s": 0.10482777655124664,
       "phases": {
-        "events loading (Study.run)": 0.5120219141244888,
-        "events url map": 0.04742951691150665,
-        "figures build": 0.005420908331871033,
-        "verdict": 0.0012082308530807495,
-        "report + figures": 0.9367505311965942
+        "events loading (Study.run)": 0.17374616861343384,
+        "events url map": 0.012927085161209106,
+        "figures build": 0.0017020702362060547,
+        "verdict": 0.00017914175987243652,
+        "report + figures": 0.3306313008069992
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T124257Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T134012Z_validation.single.html"
   },
   "failures": []
 }

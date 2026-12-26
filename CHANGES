@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+  - Link both author sources to the same PD Gait folder and identify the registry terms. Correct acquisition settings from the original BrainVision headers.
+
 1.0.4	2026-12-26
   - Include the full PDDL-1.0 text and describe the file layout and 66 channels per recording.
 
