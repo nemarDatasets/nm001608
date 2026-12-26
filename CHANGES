@@ -1,5 +1,5 @@
 1.0.6	2026-12-26
-	- Connect the PD Gait registry terms to the study through its grant, article and download links. Remove the workstation directory from electrode layout comments and refresh NeuralReport.
+  - Connect the PD Gait registry terms to the study through its grant, article and download links. Remove the workstation directory from electrode layout comments and refresh NeuralReport.
 
 1.0.5	2026-12-26
   - Link both author sources to the same PD Gait folder and identify the registry terms. Correct acquisition settings from the original BrainVision headers.
