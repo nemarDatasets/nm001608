@@ -21,7 +21,3 @@ The `.eeg` signal files are byte-identical to the pinned release and all 39 have
 ## Authors
 
 Arun Singh, Rachel C. Cole, Arturo I. Espinoza, Darin Brown, James F. Cavanagh, Nandakumar S. Narayanan.
-
-## Ethics
-
-No ethics approval statement was verified for this conversion. The study paper's ethics sentence could not be retrieved and checked verbatim during conversion, so no `EthicsApprovals` entry is provided. Ethics status for the original study should be confirmed against the paper before release.
