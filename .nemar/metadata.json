@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
-  "description": "Raw EEG recordings from 39 participants, including healthy controls and people with Parkinson's disease, performing a lower-limb pedaling task. Each trial has a warning cue followed by a GO cue that instructs one pedal rotation. The data support analysis of frontal theta and beta oscillations during lower-limb movement. They are a BIDS conversion of the BrainVision release of the original study.",
-  "methods_description": "EEG was recorded in BrainVision format during a pedaling task in which a black warning cue preceded a green GO cue instructing one pedal rotation. The BIDS conversion keeps the original .eeg signal files byte-identical. BrainVision file references were updated for BIDS naming, and New Segment acquisition timestamps were replaced with a placeholder.",
+  "description": "Raw EEG recordings from 39 participants (healthy controls and people with Parkinson's disease) performing a lower-limb pedaling task. A warning cue is followed by a GO cue that instructs one pedal rotation, allowing study of frontal theta and beta oscillations during movement. The data are a BIDS conversion of BrainVision recordings from the original release.",
+  "methods_description": "EEG was recorded in BrainVision format while participants completed a pedaling task. A black warning cue preceded a green GO cue instructing one pedal rotation. Marker codes 1 and 2 correspond to the warning and GO cues. The BIDS conversion kept the original signal files byte-identical and anonymized the acquisition timestamps.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8a85b2673129231b5b18253736dde4f19e862ff60f118d33da2e831e8492f033"
+  "source_hash": "e53c392f261bbda1cadcb9f790aad208edd4d7026006b79f6b3b17ec57e1ca07"
 }
