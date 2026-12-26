@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Frontal theta and beta oscillations during lower-limb movement in Parkinson’s disease: raw pedaling EEG",
-  "description": "Raw EEG recordings from 39 participants (healthy controls and people with Parkinson's disease) performing a lower-limb pedaling task. A warning cue is followed by a GO cue that instructs one pedal rotation, allowing study of frontal theta and beta oscillations during movement. The data are a BIDS conversion of BrainVision recordings from the original release.",
-  "methods_description": "EEG was recorded in BrainVision format while participants completed a pedaling task. A black warning cue preceded a green GO cue instructing one pedal rotation. Marker codes 1 and 2 correspond to the warning and GO cues. The BIDS conversion kept the original signal files byte-identical and anonymized the acquisition timestamps.",
+  "title": "Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task",
+  "description": "Continuous BrainVision EEG and ankle accelerometry recorded during a lower-limb pedaling task in 26 people with Parkinson's disease and 13 healthy controls (39 recordings, about 3.3 hours in total). Participants saw a warning cue followed by a GO cue that prompted one pedal rotation. The dataset supports study of frontal theta and beta oscillations during lower-limb movement and classification of Parkinson's disease.",
+  "methods_description": "EEG was recorded with a 64-channel Brain Products cap, Pz online reference, FPz ground and a 0.1 Hz high-pass filter at 500 Hz. Each file stores 63 EEG channels plus three left-ankle accelerometer axes. Participants performed a cued pedaling task with a warning circle followed by a green GO circle for one pedal rotation.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,20 @@
     {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "theta oscillations"
+      "term": "pedaling task"
     },
     {
-      "term": "beta oscillations"
+      "term": "accelerometry"
     },
     {
       "term": "lower-limb movement"
     },
     {
-      "term": "pedaling"
+      "term": "theta oscillations"
     }
   ],
   "related_identifiers": [
@@ -71,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e53c392f261bbda1cadcb9f790aad208edd4d7026006b79f6b3b17ec57e1ca07"
+  "source_hash": "810f1a1314112bf14ed6e360dee3960157c18907217d57a4372118016a2606a4"
 }
