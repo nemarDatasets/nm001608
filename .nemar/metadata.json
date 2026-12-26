@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task",
-  "description": "Continuous 64-channel BrainVision EEG and left-ankle accelerometry recorded during a lower-limb pedaling task. The dataset comprises 39 recordings, one per participant, from 26 people with Parkinson's disease and 13 controls, totaling about 3.3 hours. It supports study of frontal theta and beta oscillations during lower-limb movement and classification of Parkinson's disease. Data are provided as raw BIDS with event markers for warning and GO cues.",
+  "description": "Each continuous BrainVision recording contains 63 EEG channels and three left-ankle accelerometer axes recorded during a lower-limb pedaling task. The dataset comprises 39 recordings, one per participant, from 26 people with Parkinson's disease and 13 controls, totaling about 3.3 hours. It supports study of frontal theta and beta oscillations during lower-limb movement and classification of Parkinson's disease. Data are provided as raw BIDS with event markers for warning and GO cues.",
   "methods_description": "EEG was recorded with a 64-channel cap and Brain Products actiCHamp amplifier (Pz online reference, FPz ground) at 500 Hz, yielding 63 EEG channels plus three ankle accelerometer axes. Participants performed a pedaling task in which a small black circle warned them to prepare and a green circle prompted one pedal rotation. All subjects provided written informed consent and the protocols were approved by the University of Iowa IRB.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
