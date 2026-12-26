@@ -1,3 +1,6 @@
+1.0.4	2026-12-26
+  - Include the full PDDL-1.0 text and describe the file layout and 66 channels per recording.
+
 1.0.3	2026-12-26
   - Cite the PRED+CT d011 rights notice and study approval, align the title with the pinned mirror, document the acquisition filter and marker timing, and refresh NeuralReport.
 

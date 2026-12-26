@@ -16,11 +16,15 @@ The registry gives the following notice under “Additional Information” (orig
 
 The notice links to the [Open Data Commons PDDL 1.0](https://opendatacommons.org/licenses/pddl/1.0/). This is the PDDL-1.0 dedication documented in the mirror and in `LICENSE`.
 
+## File layout
+
+Each participant has a single `sub-*/eeg/` directory. The BrainVision header (`.vhdr`) points to the signal (`.eeg`) and markers (`.vmrk`). The EEG JSON sidecar describes acquisition. The channels and events tables list the signal columns and marker timing, respectively. The root `participants.tsv` contains only participant labels.
+
 ## Task and signals
 
 In `task-pedaling`, a small black circle warned participants to prepare. A green circle prompted one pedal rotation. The event tables contain 2,128 warning cues (code 1), 2,120 GO cues (code 2) and five additional segment boundaries. The first segment marker in each recording remains in the marker file. Event durations describe the one-sample markers. The paper reports a 0.5-second display for the warning cue.
 
-The study used a 64-channel cap with Brain Products equipment, Pz as online reference, FPz as ground and a 0.1 Hz high-pass filter during acquisition. Each file stores 63 EEG channels and three left-ankle accelerometer axes (X, Y and Z, classified as MISC). The accelerometer unit label `C` comes from the BrainVision headers. Acquisition and stored sampling rates are both 500 Hz. The analysis steps described in the paper, including epoching and average referencing, apply to the processed data excluded here.
+The study used a 64-channel cap with Brain Products equipment, Pz as online reference, FPz as ground and a 0.1 Hz high-pass filter during acquisition. Each recording has 66 channels in total, comprising 63 EEG channels and three left-ankle accelerometer axes (X, Y and Z, classified as MISC). The accelerometer unit label `C` comes from the BrainVision headers. Acquisition and stored sampling rates are both 500 Hz. The analysis steps described in the paper, including epoching and average referencing, apply to the processed data excluded here.
 
 BrainVision file references use BIDS filenames. All 44 New Segment timestamps use the placeholder `19000101000000000000`. The quality report is in `derivatives/neuralreport/report.html`.
 
