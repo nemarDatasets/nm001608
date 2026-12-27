@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001608-blue)](https://doi.org/10.82901/nemar.nm001608)
+
 # Singh2020: EEG Parkinson's Classification Dataset with Pedaling Task
 
 This raw BIDS dataset contains continuous BrainVision EEG and ankle accelerometry from a lower-limb pedaling study. The 39 recordings span 3.320767 hours, one recording per participant. The study included 26 people with Parkinson’s disease and 13 controls.
